@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Dia dos Namorados</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Cover Page -->
+    <div class="cover-page" id="coverPage">
+        <div class="cover-content">
+            <h1>Feliz Dia dos Namorados</h1>
+            <p>Para David Ferreira</p>
+            <button class="click-button" onclick="revealMessage()">clica aqui</button>
+        </div>
+    </div>
+
+    <!-- Message Page -->
+    <div class="message-page hidden" id="messagePage">
+        <div class="message-container">
+            <p class="message-intro">Hoje eu queria te entregar um pedacinho do que você faz florescer em mim.</p>
+            
+            <div class="navigation-buttons">
+                <button class="nav-button" onclick="goBack()">← voltar</button>
+                <button class="nav-button" onclick="goNext()">próxima →</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Letter Page -->
+    <div class="letter-page hidden" id="letterPage">
+        <div class="letter-container">
+            <h1>Feliz Dia dos Namorados</h1>
+            <p>
+                Meu amor, você é uma das pessoas mais especiais da minha vida.
+                Eu sou imensamente grato por ter você comigo, por cada cuidado, cada riso,
+                cada abraço e por tudo que a gente constrói juntos.
+                Obrigado por me mostrar o amor de um jeito tão bonito, leve e verdadeiro.
+                Eu te amo muito, mais do que consigo colocar em palavras, e quero continuar
+                escolhendo você em todos os dias.
+            </p>
+            <p class="signature">Com amor, Wallace</p>
+
+            <div class="navigation-buttons">
+                <button class="nav-button" onclick="goBack()">← voltar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
